@@ -5,10 +5,12 @@ import com.authservice.entity.User;
 import com.authservice.service.UserService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Component;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 
 @RestController
+@Component
 public class UserController {
 
     private final UserService userService;
